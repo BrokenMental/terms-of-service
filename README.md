@@ -7,7 +7,7 @@
 - `index.html`: 약관 목록
 - `quiz/index.html`: 내가 쓰려고 만든 퀴즈 앱 서비스 이용약관 (운영자 하진욱, 문의 nukabyte@gmail.com)
 - `.nojekyll`: GitHub Pages에서 정적 파일 그대로 게시
-- `CHANGELOG.md`: 작성·검증·변경 이력
+- `todo_logs/`: 작성·검증·변경 기록
 - `AGENTS.md`: 후속 변경 시 작업 지침
 
 ## 현재 상태
@@ -46,7 +46,7 @@ HTML 작성·로컬 검증을 마쳤으며, 사용자 요청으로 GitHub 원격
 - Google Play 판매자 상태·앱별 약관: https://support.google.com/googleplay/android-developer/answer/17594752?hl=ko
 - Google Play 환불 정책: https://support.google.com/googleplay/answer/2479637?hl=ko
 
-게시·약관 내용 변경 시 CHANGELOG.md에 적용일과 검증 결과를 기록합니다. 계정 비밀번호, API 키, 주문 원본이나 이용자 기록은 이 저장소에 보관하지 않습니다.
+게시·약관 내용 변경 시 `todo_logs/YYYY-MM-DD.md`에 적용일과 검증 결과를 기록합니다. 계정 비밀번호, API 키, 주문 원본이나 이용자 기록은 이 저장소에 보관하지 않습니다.
 
 ## 배워언어 추가 (2026-11-09)
 

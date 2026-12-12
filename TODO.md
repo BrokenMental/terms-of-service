@@ -1,0 +1,13 @@
+# 현재 상태와 다음 작업
+
+## 현재 상태
+
+퀴즈, 배워언어, 라펀다스의 약관과 목록 페이지가 있다. [약관 구성과 게시 절차](README.md) · [라펀다스 기록](todo_logs/todo_log_2026-11-18.md)
+
+## 다음 작업
+
+[게시 전후 확인 항목](README.md)에 따라 Pages 공개 여부와 앱별 URL, Play Console 등록 상태를 확인한다. 운영 확인과 게시에는 별도 요청이 필요하다.
+
+## 상세 작업 기록
+
+[2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)

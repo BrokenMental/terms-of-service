@@ -11,3 +11,5 @@
 ## 상세 작업 기록
 
 [2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)
+
+[2026-12-13 정적 문서의 검증과 보고 기준 정리](todo_logs/todo_log_2026-12-13.md#scope-update)

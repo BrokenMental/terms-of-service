@@ -1,6 +1,6 @@
 # terms-of-service
 
-앱별 서비스 이용약관을 공개하기 위한 정적 HTML 저장소입니다. `C:/dev/privacy-policy`와 같이 앱별 하위 폴더를 사용합니다. 별도 설치·빌드·API 키 없이 동작합니다.
+앱별 서비스 이용약관을 공개하기 위한 정적 HTML 저장소입니다. `C:/dev/project/privacy-policy`와 같이 앱별 하위 폴더를 사용합니다. 별도 설치·빌드·API 키 없이 동작합니다.
 
 ## 파일 구성
 

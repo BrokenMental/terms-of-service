@@ -89,3 +89,9 @@ Google 비밀번호는 Google에서 관리합니다. 지원 버전의 **설정 �
 [배워언어 약관 1.1](learn-lang/index.html)은 2026년 12월 31일 공지하고 같은 날 23시 59분(한국시간)부터 시행합니다. 그 전까지는 [약관 1.0](learn-lang/previous-2026-12-31.html)이 적용됩니다. 선택형 백업, 복원과 이용 종료를 설명하며 로그인 없이 학습할 수 있습니다.
 
 [변경과 검증 기록](todo_logs/todo_log_2026-12-31.md#배워언어-수동-백업과-계정-종료-약관-개정)
+
+## 반복 실행과 디스크 사용량
+
+1. 개발 전과 검증 직전에 저장소 전체와 `learn-lang/`의 파일 수와 바이트 합계를 기록한다. 숨김 파일을 포함하고 `.git`과 링크는 제외한다. 공유 캐시와 가상 디스크는 별도로 표시한다.
+2. 저장소 루트에서 `Get-ChildItem -Path */index.html -File | ForEach-Object { $html = Get-Content -LiteralPath $_.FullName -Raw -Encoding utf8; if ($html -notmatch '<title>' -or $html -notmatch 'viewport' -or $html -notmatch '</html>') { throw $_.Name }; $_.Directory.Name }` 명령을 같은 조건으로 두 번 실행한다. 각 실행 후 같은 범위를 측정하고 새 경로가 계속 생기는지 확인한다. 다른 작업이 파일을 생성한다면 해당 출력도 따로 측정한다.
+3. 모든 앱의 `index.html`을 검사한다. 시행일별 약관과 공개 URL은 유지한다. 정리 전후 수치와 보존 이유, 재검증 결과는 날짜별 작업 로그에 남긴다.

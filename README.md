@@ -36,7 +36,7 @@ Google 비밀번호는 Google에서 관리합니다. 지원 버전의 **설정 �
 4. 배포 완료 후 아래 예상 URL이 로그인 없이 열리는지, 모바일 화면·개인정보처리방침 연결이 정상인지 확인합니다.
 5. 공개 약관 내용과 Play Console에 입력한 운영자/연락처/상품 설명을 대조하고 앱별 서비스 약관 URL에 등록합니다.
 
-**게시 후 예상 주소** (현재 공개 여부 미확인):
+**앱별 약관 주소**
 - 목록: https://brokenmental.github.io/terms-of-service/
 - 퀴즈 앱: https://brokenmental.github.io/terms-of-service/quiz/
 - 배워언어: https://brokenmental.github.io/terms-of-service/learn-lang/
@@ -86,6 +86,6 @@ Google 비밀번호는 Google에서 관리합니다. 지원 버전의 **설정 �
 
 ## 배워언어 수동 백업과 계정 종료 약관 개정
 
-배워언어 약관은 지원 버전용 개정 초안이다. 게시 전에 계정 삭제 화면·Firestore 권한·문의 절차와 처리방침을 함께 확인한다. 기존 버전 표시는 게시 확정 전까지 유지했다.
+[배워언어 약관 1.1](learn-lang/index.html)은 2026년 12월 31일 공지하고 같은 날 23시 59분(한국시간)부터 시행합니다. 그 전까지는 [약관 1.0](learn-lang/previous-2026-12-31.html)이 적용됩니다. 선택형 백업, 복원과 이용 종료를 설명하며 로그인 없이 학습할 수 있습니다.
 
 [변경과 검증 기록](todo_logs/todo_log_2026-12-31.md#배워언어-수동-백업과-계정-종료-약관-개정)

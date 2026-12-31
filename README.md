@@ -1,6 +1,16 @@
-# terms-of-service
+# 앱별 서비스 이용약관
 
-앱별 서비스 이용약관을 공개하기 위한 정적 HTML 저장소입니다. `C:/dev/project/privacy-policy`와 같이 앱별 하위 폴더를 사용합니다. 별도 설치·빌드·API 키 없이 동작합니다.
+[약관 목록](index.html)에서 앱을 선택하세요. 아래 링크는 저장소의 파일이며 실제 공개본과 반영 시점이 다를 수 있습니다.
+
+| 앱 | 약관에서 확인할 사항 |
+| --- | --- |
+| [퀴즈 앱](quiz/index.html) | 계정 이용과 회원 탈퇴, 구매·환불 |
+| [배워언어](learn-lang/index.html) | 기기 기록과 수동 백업, 계정 삭제 범위 |
+| [라펀다스](lafundas/index.html) | 기기 내 학습 기록과 초기화, 스토어 이용 |
+
+## 배워언어의 계정과 기록 관리
+
+Google 비밀번호는 Google에서 관리합니다. 지원 버전의 **설정 → Google 계정 백업·복원**에서 서버 백업만 삭제하거나 본인 확인 후 앱 계정까지 삭제할 수 있습니다. 기기 기록과 Google 계정 자체는 유지됩니다. 별도로 복사한 백업은 직접 관리하세요.
 
 ## 파일 구성
 
@@ -12,7 +22,7 @@
 
 ## 현재 상태
 
-HTML 작성·로컬 검증을 마쳤으며, 사용자 요청으로 GitHub 원격 `https://github.com/BrokenMental/terms-of-service`를 origin에 연결했습니다. 원격이 비어 있음을 확인하고 main 최초 push를 준비했습니다. GitHub Pages 활성화·공개 URL 및 Play Console 등록은 별도 확인 대상입니다. 기존 privacy-policy 저장소와 퀴즈 앱의 런타임·AAB는 변경하지 않습니다.
+별도의 설치나 API 키가 필요 없는 정적 HTML입니다. GitHub Pages에 게시하기 전에 기존 공개본, 서비스 운영자와 시행일을 확인하세요. 로컬에서 작성한 개정안이 공개됐다고 가정하지 않습니다.
 
 ## 미리보기
 
@@ -20,15 +30,17 @@ HTML 작성·로컬 검증을 마쳤으며, 사용자 요청으로 GitHub 원격
 
 ## GitHub Pages 게시
 
-1. 기존 정책 사이트와 같은 GitHub 계정 `BrokenMental`에 `terms-of-service` 저장소를 준비합니다. 로컬 origin은 해당 저장소로 설정되어 있습니다.
-2. 원격을 연결하고 `main` 브랜치를 push합니다. 원격에 기존 내용이 있다면 먼저 확인하며 강제 push하지 않습니다.
-3. 저장소 Settings → Pages에서 `Deploy from a branch`, `main`, `/(root)`를 선택합니다. 계정의 Pages 이용 조건과 저장소 공개 범위를 확인합니다.
+1. 저장소의 Git 원격과 게시 브랜치, 현재 Pages 설정을 확인합니다. 기존 연결을 유지하고 별도 요청이 있을 때만 게시합니다.
+2. 게시 대상 전체 변경을 검토합니다. 승인된 범위에서만 원격을 갱신하며 기존 이력을 강제로 바꾸지 않습니다.
+3. 최초 설정이 필요한 경우에만 별도 승인 후 저장소 Settings → Pages에서 `Deploy from a branch`, `main`, `/(root)`를 선택합니다. 계정의 Pages 이용 조건과 저장소 공개 범위를 확인합니다.
 4. 배포 완료 후 아래 예상 URL이 로그인 없이 열리는지, 모바일 화면·개인정보처리방침 연결이 정상인지 확인합니다.
 5. 공개 약관 내용과 Play Console에 입력한 운영자/연락처/상품 설명을 대조하고 앱별 서비스 약관 URL에 등록합니다.
 
 **게시 후 예상 주소** (현재 공개 여부 미확인):
 - 목록: https://brokenmental.github.io/terms-of-service/
 - 퀴즈 앱: https://brokenmental.github.io/terms-of-service/quiz/
+- 배워언어: https://brokenmental.github.io/terms-of-service/learn-lang/
+- 라펀다스: https://brokenmental.github.io/terms-of-service/lafundas/
 
 기존 개인정보처리방침은 https://brokenmental.github.io/privacy-policy/quiz/ 이며 이용약관과 별도입니다.
 
@@ -48,6 +60,9 @@ HTML 작성·로컬 검증을 마쳤으며, 사용자 요청으로 GitHub 원격
 
 게시·약관 내용 변경 시 `todo_logs/todo_log_YYYY-MM-DD.md`에 적용일과 검증 결과를 기록합니다. 계정 비밀번호, API 키, 주문 원본이나 이용자 기록은 이 저장소에 보관하지 않습니다.
 
+<details>
+<summary>최초 추가 당시의 준비 기록</summary>
+
 ## 배워언어 추가 (2026-11-09)
 
 - `learn-lang/index.html`: 배워언어 서비스 이용약관. 로컬 영어·일본어 학습, 포인트 상점, 기록/백업, TTS/학습 알림, 콘텐츠·이용자 권리를 반영했다.
@@ -66,6 +81,8 @@ HTML 작성·로컬 검증을 마쳤으며, 사용자 요청으로 GitHub 원격
 - 개인정보처리방침: https://brokenmental.github.io/privacy-policy/lafundas/
 - Google Play 판매자 안내와 환불 정책을 확인했다. 법적 권리 일괄 배제나 임의 환불 기한을 두지 않았다. 법률 검토·실제 구매/환불 실증은 별도다.
 - 검증: HTML 구조·UTF-8·viewport·목차/상대 링크 및 임시 HTTP200/한글 응답 확인. 브라우저 시각 검수는 미수행.
+
+</details>
 
 ## 배워언어 수동 백업과 계정 종료 약관 개정
 

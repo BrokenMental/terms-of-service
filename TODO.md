@@ -20,7 +20,7 @@
 
 ## 다음 작업
 
-- [ ] **사전 검토 · 결과물과 원본의 이용 조건** — 출시 버전 점검 시 [Fish Speech](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#음향-도입-조건)의 출력물과 모델 납품 구분, [Game-icons.net](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#픽셀과-원화-참고-자료)의 작가 표시 사례를 참고한다. 실제 제공하는 다운로드·공유 기능에 한해 사용자에게 허용한 범위와 원본 허가가 맞는지 확인한다. 후보 도구만으로 공개 약관을 바꾸지 않는다. [검토 기록](todo_logs/todo_log_2027-01-02.md#개발-도구-사전-검토-항목-추가)
+- [ ] **결과물과 원본의 이용 조건** — 출시 버전에서 실제로 제공하는 다운로드·공유 기능에 한해 출력물 이용과 모델·소재 원본 재배포 허가를 구분한다. 작가 표시 의무와 사용자에게 허용한 범위를 원본 허가와 대조한다. 후보 도구만으로 공개 약관을 바꾸지 않는다. [검토 기준](todo_logs/todo_log_2027-01-02.md#이전-사전-링크와-검수-기준-분리)
 
 [게시 전후 확인 항목](README.md)에 따라 Play Console 등록 상태를 실제 출시 버전과 대조한다.
 
